@@ -82,9 +82,49 @@
      use zabbix;
      show tables;
 
-**Liberar regra no firewall**
-    firewall-cmd --permanent --add-port=3306/tcp
-    firewall-cmd --reload
+### Liberar regra no firewall
+     firewall-cmd --permanent --add-port=3306/tcp
+     firewall-cmd --reload
+
+# DEBIAN
+
+**Configurações**
+
+     hostnamectl status
+     ip addr
+     /etc/network/interfaces
+        auto ens33
+        iface ens33 inet static
+        address 192.168.0.100
+        netmask 255.255.255.0
+        network 192.168.0.0
+        broadcast 192.168.0.255
+        gateway 192.168.0.1
+        iface ens33 inet6 auto
+
+     systemctl restart networking
+
+     nano /etc/apt/sources.list
+       #deb cdrom
+       deb http://deb.debian.org/debian/ buster main non-free contrib
+       deb-src http://deb.debian.org/debian/ buster main non-free contrib
+       deb http://security.debian.org/debian-security buster/updates main contrib non-free
+       deb-src http://security.debian.org/debian-security buster/updates main contrib non-free
+       deb http://deb.debian.org/debian/ buster-updates main contrib non-free
+       deb-src http://deb.debian.org/debian/ buster-updates main contrib non-free
+       deb http://deb.debian.org/debian/ buster-backports main contrib non-free
+       deb-src http://deb.debian.org/debian/ buster-backports main contrib non-free
+
+     apt update
+     apt install net-tools
+     apt install sudo -y usermod -aG sudo nome_de_usuário
+     apt-get -y install ssh openssh-server
+
+# Comandos para ambos
+
+   
+     
+
 
 
 
