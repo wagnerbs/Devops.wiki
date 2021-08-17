@@ -201,6 +201,29 @@ netstat -tupan | grep 22 >> Exibe se a porta 22 está aberta.
         dst Destino (especificar IP)
         src Origem (Especificar IP)
 
+### DHCLIENT
+     dhclient -i eth0 >> Força a eth0 pegar ip de um servidor dhcp ativo.
+
+### TRACEROUTE
+     traceroute 8.8.8.8 >> Irá traçar a rota até o destino, exibindo todos os saltos realizados.
+
+### TRACEPATCH
+     tracepatch 8.8.8.8 >> Parecido com o traceroute porém trás menos informações e não precisa ser executado como usuário com privilégios(root).
+### MTR
+     mtr 8.8.8.8 >> É como se fosse o traceroute só que melhorado, no traceroute, você tem que executar novamente para ver os saltos novamente, já o mtr exibe em tempo real, e também exibe se tem perda até o destino.
+
+### NMAP
+     nmap -O 192.168.1.1 >> Exibe informações do host, como: Se o host está ativo, Portas de quês estão abertas, Versão do Kernel ou Sistema Operacional.
+
+### IPTRAF
+     iptraf-ng >> Acompanhar em tempo real o tráfego da interface de rede, na interface gráfica selecione: IP traffic monitor&nbsp;e interface que quer monitorar, no meu caso eth0.
+
+### NBTSCAN
+     nbtscan 192.168.1.1 >> Descobrir o hostname do IP.
+
+
+
+
 
 
 
