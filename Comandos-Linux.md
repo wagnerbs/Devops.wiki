@@ -35,6 +35,7 @@
      IPV6_FAILURE_FATAL=no
      IPV6_ADDR_GEN_MODE=stable-privacy
 
+**systemctl restart NetworkManager**
 
 
 
