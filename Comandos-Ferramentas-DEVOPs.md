@@ -1,1 +1,1 @@
-Welcome to the ComandosLinux wiki!
+Welcome to the Comandos Linux wiki!
