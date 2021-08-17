@@ -37,6 +37,65 @@
 
 **systemctl restart NetworkManager**
 
+### Para Verificar informações do systema
+     hostnamectl status
+     uname -a
+     cat /etc/redhat-release
+
+### Definir timezone
+
+     timedatectl status
+     timedatectl list-timezones
+     timedatectl set-timezone America/Sao_Paulo
+
+### Alterar hostname
+     hostnamectl set-hostname docker-zbx
+
+### Atualizar o SO
+     dnf clean all
+     dnf check-update
+
+### Pacotes Essenciais
+     dnf install -y net-tools vim epel-release wget curl tcpdump
+
+### Alterar o SELINUX
+     vi /etc/selinux/config
+     SELINUX=disabled
+     reboot
+     **ou Sem reboot:**
+     getenforce
+     sestatus
+     setenforce 0
+     sestatus
+     getenforce
+
+### Configurar MYSQL
+     dnf -y install mysql-server
+     systemctl enable --now mysqld
+     systemctl status mysqld
+     
+     mysql_secure_installation
+
+     mysql -u root -p informarsenha
+
+     show databases;
+     use zabbix;
+     show tables;
+
+**Liberar regra no firewall**
+    firewall-cmd --permanent --add-port=3306/tcp
+    firewall-cmd --reload
+
+
+
+
+     
+    
+
+
+
+
+
 
 
 
